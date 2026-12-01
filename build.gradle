@@ -5,6 +5,11 @@ plugins {
 version = '0.3.0'
 group = 'hizlipvp'
 
+repositories {
+    mavenCentral()
+    maven { url = 'https://maven.fabricmc.net/' }
+}
+
 dependencies {
     minecraft 'com.mojang:minecraft:1.21.11'
     mappings loom.officialMojangMappings()
