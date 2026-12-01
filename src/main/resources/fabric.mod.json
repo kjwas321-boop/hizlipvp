@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "hizlipvp",
+  "version": "0.3.0",
+  "name": "Hizli PvP",
+  "description": "Maksimum Agresif PvP, Zero-Latency Paket Optimizasyonu, Zirh Kirma HUD ve Telemetri Engelleyici.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "hizlipvp.HizliPvp"
+    ]
+  },
+  "mixins": [
+    "hizlipvp.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "1.21.11",
+    "fabricloader": ">=0.18.1",
+    "fabric-api": "*",
+    "java": ">=21"
+  }
+}

@@ -1,0 +1,9 @@
+HIZLI PVP 0.3.0 - Minecraft Java 1.21.11 (Fabric)
+
+YENILIKLER (v0.3.0):
+1. Launcher / Mojang Telemetri Engelleme (TelemetryMixin): Oyunun Launcher'a ve Mojang sunucularina telemetri/oturum verisi gondermesini tamamen kapatir. Arka plan ag trafigini sifirlar.
+2. EU Ping Telafisi & Instant Packet Flush (ConnectionMixin): Saldiri (Interact), Sprint Reset (PlayerCommand) ve Hareket paketleri olustugu milisaniyede channel.flush() ile ag kartina itilir. TCP_NODELAY + IP_TOS + kucuk WriteBufferWaterMark ile EU sunucularinda paket kuyruklanmasini ve vurus gecikmesini (hit-reg kaybini) en aza indirir.
+3. Packet Sprint Reset (W-Tap Otomasyonu): Rakibe vurdugunuz anda STOP_SPRINTING -> 1 tick sonra START_SPRINTING gondererek yuksek pingde bile tam knockback ve combo kilidi saglar.
+4. Zirh Durability Takibi (Armor Shred & Kendi Zirhin):
+   - Kendi giydiginiz zirhlardan en dusuk cana sahip olanin kalan durability degerini sol ustte canli gosterir.
+   - Rakibe isabet ettirdiginiz vuruslari ve rakibin zirhindan erittiginiz tahmini durability miktarini anlik gosterir. (Not: Sunucu tarafli hasar carpanini/zirh hasarini hileyle degistirmek anti-cheat ban sebebidir; bu yuzden mod tamamen meşru sekilde maksimum vurus kaydi ve canli zirh eritme takibi sunar.)

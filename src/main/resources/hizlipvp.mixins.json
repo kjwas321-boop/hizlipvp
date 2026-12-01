@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "hizlipvp.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ConnectionMixin",
+    "MinecraftMixin",
+    "TelemetryMixin",
+    "ClientboundPacketMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
